@@ -1,0 +1,28 @@
+{
+  "videos": [
+    {
+      "title": "Clink N Co guardian bell keychain reel",
+      "videoFile": "/assets/videos/product-reel-1.mp4",
+      "poster": "/assets/images/evil-eye-bell-keychain.webp",
+      "alt": "Clink N Co guardian bell keychain with blue evil eye charm",
+      "featured": true,
+      "published": true
+    },
+    {
+      "title": "Clink N Co Ronaldo football keychain reel",
+      "videoFile": "/assets/videos/product-reel-2.mp4",
+      "poster": "/assets/images/ronaldo-football-keychain-reel-cover.webp",
+      "alt": "Ronaldo football player keychain with red Football strap held in hand",
+      "featured": false,
+      "published": true
+    },
+    {
+      "title": "Clink N Co Minnie Mouse keychain reel",
+      "videoFile": "/assets/videos/product-reel-3.mp4",
+      "poster": "/assets/images/minnie-mouse-keychain-reel-cover.webp",
+      "alt": "Minnie Mouse keychain with black handle held in hand",
+      "featured": false,
+      "published": true
+    }
+  ]
+}

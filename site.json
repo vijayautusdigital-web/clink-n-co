@@ -1,0 +1,22 @@
+{
+  "brandName": "Clink N Co",
+  "tagline": "Accessories",
+  "whatsappNumber": "+91 98918 26482",
+  "instagramUrl": "https://www.instagram.com/clink.n.co/",
+  "deliveryText": "Expected delivery: 2–3 days. Please confirm availability and delivery details on WhatsApp.",
+  "siteUrl": "https://clinknco.netlify.app",
+  "gtmId": "",
+  "ga4Id": "",
+  "homepagePrimaryKeyword": "keychains",
+  "homepageSecondaryKeywords": [
+    "keychain collection",
+    "keychain designs",
+    "accessories brand"
+  ],
+  "contactPrimaryKeyword": "Clink N Co contact",
+  "contactSecondaryKeywords": [
+    "contact Clink N Co",
+    "WhatsApp enquiries"
+  ],
+  "allowAiTrainingCrawlers": false
+}

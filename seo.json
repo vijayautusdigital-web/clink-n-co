@@ -1,0 +1,52 @@
+{
+  "pages": [
+    {
+      "path": "/",
+      "title": "Clink N Co | Keychains & Accessories",
+      "description": "Discover keychains and collectible accessories at Clink N Co. Explore keychain designs and enquire directly on WhatsApp.",
+      "keywords": ["keychains", "keychain collection", "keychain designs", "accessories brand", "Clink N Co"]
+    },
+    {
+      "path": "/collections/",
+      "title": "Keychains Online | Keychain Collection | Clink N Co",
+      "description": "Browse the Clink N Co keychain collection online. Explore cute keychains and collectible keychain designs, then enquire on WhatsApp.",
+      "keywords": ["keychains online", "cute keychains", "collectible keychains", "keychain collection", "Clink N Co"]
+    },
+    {
+      "path": "/about/",
+      "title": "About Clink N Co | Keychains & Accessories",
+      "description": "Learn about Clink N Co, an accessories brand exploring keychains and collectible designs.",
+      "keywords": ["Clink N Co", "Clink N Co keychains", "accessories brand", "about Clink N Co"]
+    },
+    {
+      "path": "/contact/",
+      "title": "Clink N Co Contact | WhatsApp Enquiries",
+      "description": "Contact Clink N Co for keychain availability, product details and WhatsApp enquiries.",
+      "keywords": ["Clink N Co contact", "contact Clink N Co", "WhatsApp enquiries", "keychain enquiry"]
+    },
+    {
+      "path": "/faq/",
+      "title": "Clink N Co FAQ | Keychain Questions",
+      "description": "Find answers about Clink N Co keychains, product enquiries, WhatsApp orders and delivery timing.",
+      "keywords": ["Clink N Co FAQ", "keychain delivery", "WhatsApp keychain orders", "keychain enquiries"]
+    },
+    {
+      "path": "/blogs/",
+      "title": "Clink N Co Blog | Keychain Ideas & Gift Inspiration",
+      "description": "Read Clink N Co articles about keychain styles, accessories, collectibles and thoughtful gift ideas.",
+      "keywords": ["keychain blog", "keychain gift ideas", "accessories blog", "Clink N Co blog"]
+    },
+    {
+      "path": "/privacy/",
+      "title": "Privacy Policy | Clink N Co",
+      "description": "Read the Clink N Co privacy information for website visitors and WhatsApp enquiries.",
+      "keywords": ["Clink N Co privacy policy"]
+    },
+    {
+      "path": "/terms/",
+      "title": "Terms of Use | Clink N Co",
+      "description": "Website terms for browsing Clink N Co product information and making WhatsApp enquiries.",
+      "keywords": ["Clink N Co terms of use"]
+    }
+  ]
+}
